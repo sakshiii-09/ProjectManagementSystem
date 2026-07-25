@@ -1,0 +1,274 @@
+/* =============================================
+   PTS - Modal Styles
+   File: assets/css/modals.css
+   ============================================= */
+
+/* ===== OVERLAY ===== */
+.modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(15, 21, 53, 0.52);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 999; padding: 20px;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.22s ease, visibility 0.22s ease;
+    backdrop-filter: blur(2px);
+}
+
+.modal-overlay.open {
+    opacity: 1; visibility: visible;
+}
+
+/* ===== MODAL BOX ===== */
+.modal {
+    background: var(--surface); border-radius: var(--radius-lg);
+    width: 100%; max-width: 580px;
+    max-height: 90vh; overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+    transform: translateY(24px) scale(0.97);
+    transition: transform var(--transition), background-color var(--transition);
+    display: flex; flex-direction: column;
+    border: 1px solid var(--border-light);
+}
+
+.modal-overlay.open .modal {
+    transform: translateY(0) scale(1);
+}
+
+.modal.modal-lg { max-width: 720px; }
+.modal.modal-sm { max-width: 420px; }
+
+/* ===== MODAL HEADER ===== */
+.modal-header {
+    display: flex; align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border-light);
+    position: sticky; top: 0;
+    background: var(--surface); z-index: 1;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    transition: background-color var(--transition), border-color var(--transition);
+}
+
+.modal-header-left { display: flex; align-items: center; gap: 12px; }
+
+.modal-header-icon {
+    width: 40px; height: 40px; border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+}
+
+.modal-header-icon.blue   { background: var(--primary-light); color: var(--primary); }
+.modal-header-icon.green  { background: var(--success-bg); color: var(--success); }
+.modal-header-icon.purple { background: hsla(260, 80%, 65%, 0.15); color: #a78bfa; }
+.modal-header-icon.orange { background: hsla(38, 92%, 50%, 0.15); color: var(--warning); }
+
+.modal-title {
+    font-size: 16px; font-weight: 700; color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.modal-subtitle { font-size: 12px; color: var(--text-secondary); }
+
+.modal-close {
+    width: 32px; height: 32px; border-radius: var(--radius-sm);
+    border: none; background: var(--border-light);
+    cursor: pointer; font-size: 16px; color: var(--text-secondary);
+    display: flex; align-items: center; justify-content: center;
+    transition: background var(--transition), color var(--transition);
+}
+/* =============================================
+   PTS - Modal Styles
+   File: assets/css/modals.css
+   ============================================= */
+
+/* ===== OVERLAY ===== */
+.modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(15, 21, 53, 0.52);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 999; padding: 20px;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.22s ease, visibility 0.22s ease;
+    backdrop-filter: blur(2px);
+}
+
+.modal-overlay.open {
+    opacity: 1; visibility: visible;
+}
+
+/* ===== MODAL BOX ===== */
+.modal {
+    background: var(--surface); border-radius: var(--radius-lg);
+    width: 100%; max-width: 580px;
+    max-height: 90vh; overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+    transform: translateY(24px) scale(0.97);
+    transition: transform var(--transition), background-color var(--transition);
+    display: flex; flex-direction: column;
+    border: 1px solid var(--border-light);
+}
+
+.modal-overlay.open .modal {
+    transform: translateY(0) scale(1);
+}
+
+.modal.modal-lg { max-width: 720px; }
+.modal.modal-sm { max-width: 420px; }
+
+/* ===== MODAL HEADER ===== */
+.modal-header {
+    display: flex; align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border-light);
+    position: sticky; top: 0;
+    background: var(--surface); z-index: 1;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    transition: background-color var(--transition), border-color var(--transition);
+}
+
+.modal-header-left { display: flex; align-items: center; gap: 12px; }
+
+.modal-header-icon {
+    width: 40px; height: 40px; border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+}
+
+.modal-header-icon.blue   { background: var(--primary-light); color: var(--primary); }
+.modal-header-icon.green  { background: var(--success-bg); color: var(--success); }
+.modal-header-icon.purple { background: hsla(260, 80%, 65%, 0.15); color: #a78bfa; }
+.modal-header-icon.orange { background: hsla(38, 92%, 50%, 0.15); color: var(--warning); }
+
+.modal-title {
+    font-size: 16px; font-weight: 700; color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.modal-subtitle { font-size: 12px; color: var(--text-secondary); }
+
+.modal-close {
+    width: 32px; height: 32px; border-radius: var(--radius-sm);
+    border: none; background: var(--border-light);
+    cursor: pointer; font-size: 16px; color: var(--text-secondary);
+    display: flex; align-items: center; justify-content: center;
+    transition: background var(--transition), color var(--transition);
+}
+
+.modal-close:hover { background: var(--danger-bg); color: var(--danger); }
+
+/* ===== MODAL BODY ===== */
+.modal-body { padding: 22px 24px; flex: 1; color: var(--text-primary); }
+
+/* Note: Form element styles (form-grid, form-input, form-select, etc.) have been promoted to common.css */
+
+/* ===== SECTION DIVIDER ===== */
+.form-section-title {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    letter-spacing: 1px; text-transform: uppercase;
+    grid-column: 1 / -1;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-light);
+    margin-top: 4px;
+}
+
+/* ===== MODAL FOOTER ===== */
+.modal-footer {
+    display: flex; align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 24px 20px;
+    border-top: 1px solid var(--border-light);
+    background: var(--border-light);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    position: sticky; bottom: 0;
+    transition: background-color var(--transition), border-color var(--transition);
+}
+
+.btn-modal-cancel {
+    padding: 9px 22px;
+    border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    background: var(--surface); font-size: 13px;
+    font-weight: 600; color: var(--text-primary);
+    cursor: pointer; transition: all var(--transition);
+    font-family: inherit;
+}
+
+.btn-modal-cancel:hover { border-color: var(--text-muted); background: var(--border-light); }
+
+.btn-modal-save {
+    padding: 9px 24px;
+    background: var(--primary); color: #fff;
+    border: none; border-radius: var(--radius-sm);
+    font-size: 13px; font-weight: 600;
+    cursor: pointer;
+    display: flex; align-items: center; gap: 7px;
+    transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+    font-family: inherit;
+    box-shadow: 0 2px 8px var(--primary-ring);
+}
+
+.btn-modal-save:hover { background: var(--primary-dark); box-shadow: 0 4px 14px var(--primary-ring); transform: translateY(-1px); }
+.btn-modal-save:active { transform: translateY(0); }
+.btn-modal-save:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* ===== DELETE CONFIRM MODAL ===== */
+.modal-delete { max-width: 400px; text-align: center; }
+
+.delete-icon-wrap {
+    width: 68px; height: 68px; border-radius: 50%;
+    background: var(--danger-bg); margin: 0 auto 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    color: var(--danger);
+}
+
+.delete-title    { font-size: 18px; font-weight: 700; color: var(--text-primary); margin-bottom: 8px; }
+.delete-subtitle { font-size: 13.5px; color: var(--text-secondary); margin-bottom: 22px; line-height: 1.6; }
+
+.btn-delete-confirm {
+    flex: 1; padding: 11px;
+    background: var(--danger); color: #fff;
+    border: none; border-radius: var(--radius-sm);
+    font-size: 14px; font-weight: 600;
+    cursor: pointer; transition: background var(--transition);
+    font-family: inherit;
+}
+
+.btn-delete-confirm:hover { background: var(--danger-hover, #dc2626); }
+
+/* ===== STATUS TOGGLE IN FORM ===== */
+.status-toggle-wrap {
+    display: flex; align-items: center; gap: 10px;
+}
+
+.toggle-switch {
+    position: relative; width: 44px; height: 24px;
+    flex-shrink: 0;
+}
+
+.toggle-switch input { opacity: 0; width: 0; height: 0; }
+
+.toggle-slider {
+    position: absolute; inset: 0;
+    background: var(--border); border-radius: 24px;
+    cursor: pointer; transition: background var(--transition);
+}
+
+.toggle-slider:before {
+    content: ''; position: absolute;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: #fff; top: 3px; left: 3px;
+    transition: transform var(--transition);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.toggle-switch input:checked + .toggle-slider { background: var(--success); }
+.toggle-switch input:checked + .toggle-slider:before { transform: translateX(20px); }
+
+.toggle-label { font-size: 13px; color: var(--text-primary); font-weight: 500; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .modal { max-width: 100%; margin: 10px; }
+}

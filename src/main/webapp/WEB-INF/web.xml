@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         id="WebApp_ID" version="5.0">
+
+  <display-name>PTS</display-name>
+
+  <welcome-file-list>
+    <welcome-file>login.jsp</welcome-file>
+  </welcome-file-list>
+
+  <!-- ══ AUTH FILTER ══════════════════════════════ -->
+  <filter>
+    <filter-name>AuthFilter</filter-name>
+    <filter-class>com.adda.pts.filter.AuthFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+
+  <!-- ══ SERVLETS ═════════════════════════════════ -->
+
+  <servlet>
+    <servlet-name>ForgotPasswordController</servlet-name>
+    <servlet-class>com.adda.pts.controller.ForgotPasswordController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ForgotPasswordController</servlet-name>
+    <url-pattern>/ForgotPassword</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>LoginController</servlet-name>
+    <servlet-class>com.adda.pts.controller.LoginController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginController</servlet-name>
+    <url-pattern>/Login</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ChangePasswordController</servlet-name>
+    <servlet-class>com.adda.pts.controller.ChangePasswordController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ChangePasswordController</servlet-name>
+    <url-pattern>/ChangePassword</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DashboardController</servlet-name>
+    <servlet-class>com.adda.pts.controller.DashboardController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DashboardController</servlet-name>
+    <url-pattern>/Dashboard</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>EmployeeController</servlet-name>
+    <servlet-class>com.adda.pts.controller.EmployeeController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>EmployeeController</servlet-name>
+    <url-pattern>/Employee</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ClientController</servlet-name>
+    <servlet-class>com.adda.pts.controller.ClientController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ClientController</servlet-name>
+    <url-pattern>/Client</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>UserController</servlet-name>
+    <servlet-class>com.adda.pts.controller.UserController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>UserController</servlet-name>
+    <url-pattern>/User</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ProjectController</servlet-name>
+    <servlet-class>com.adda.pts.controller.ProjectController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ProjectController</servlet-name>
+    <url-pattern>/Project</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>TaskController</servlet-name>
+    <servlet-class>com.adda.pts.controller.TaskController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TaskController</servlet-name>
+    <url-pattern>/Task</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ActivityLogController</servlet-name>
+    <servlet-class>com.adda.pts.controller.ActivityLogController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ActivityLogController</servlet-name>
+    <url-pattern>/ActivityLog</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ProjectTeamController</servlet-name>
+    <servlet-class>com.adda.pts.controller.ProjectTeamController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ProjectTeamController</servlet-name>
+    <url-pattern>/ProjectTeam</url-pattern>
+  </servlet-mapping>
+
+</web-app>
